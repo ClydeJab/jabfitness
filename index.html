@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jab Fitness | Αρχική</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+</head>
+<body>
+
+<nav>
+<div class="nav-container">
+<div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="Jab Fitness Logo">
+    </a>
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Αρχική</a></li>
+<li><a href="about.html">Σχετικά</a></li>
+<li class="dropdown">
+<a href="#">Υπηρεσίες</a>
+
+<ul class="dropdown-menu">
+
+<li><a href="personal.html">Personal Training</a></li>
+
+<li><a href="group.html">Small Group Training</a></li>
+
+<!--<li><a href="online.html">Online Training</a></li> -->
+
+<li><a href="boxing.html">Boxing</a></li>
+
+
+
+</ul>
+
+</li>
+
+<li><a href="blog.html">Άρθρα</a></li>
+<li><a href="contact.html">Επικοινωνία</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero hero-home">
+    <div class="hero-content">
+        <div class="hero-text">
+
+            <h1 class="hero-title hero-brand">
+                Fitness Without the Noise.
+         </h1>
+
+            <!--
+            <p class="hero-services">
+                PERSONAL TRAINING • SMALL GROUP TRAINING • BOXING
+            </p>
+             -->
+
+            <a href="contact.html" class="cta-btn">
+                ΚΛΕΙΣΕ ΣΥΝΕΔΡΙΑ
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- SERVICES -->
+
+<section>
+
+<h2 class="section-title">Υπηρεσίες</h2>
+
+<div class="services-grid">
+
+<a href="personal.html" class="service-card">
+
+<img src="images/personal.jpg" alt="Personal Training">
+
+<div class="service-content">
+
+<h3>Personal Training</h3>
+
+<p>
+Εξατομικευμένη προπόνηση 1:1 σχεδιασμένη αποκλειστικά για τους στόχους σου.
+</p>
+
+<span>Περισσότερα →</span>
+
+</div>
+
+</a>
+
+
+<a href="group.html" class="service-card">
+
+<img src="images/group.jpg" alt="Small Group">
+
+<div class="service-content">
+
+<h3>Small Group Training</h3>
+
+<p>
+Προπονήσου σε μικρή ομάδα με προσωπική καθοδήγηση και υψηλή ποιότητα προπόνησης.
+</p>
+
+<span>Περισσότερα →</span>
+
+</div>
+
+</a>
+
+
+<a href="boxing.html" class="service-card">
+
+<img src="images/boxing.jpg" alt="Boxing">
+
+<div class="service-content">
+
+<h3>Boxing</h3>
+
+<p>
+Τεχνική, φυσική κατάσταση και αυτοπεποίθηση μέσα από την πυγμαχία.
+</p>
+
+<span>Περισσότερα →</span>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews-section">
+
+<h2 class="section-title">
+Κριτικές
+</h2>
+
+<div class="swiper reviewsSwiper">
+
+<div class="swiper-wrapper">
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Άψογη καθοδήγηση, συνέπεια και φοβερή μεταδοτικότητα. Προσαρμόζει τα πάντα πάνω σου με προσοχή. Κορυφαία επιλογή!',
+'Maria Tasioula',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Άψογη καθοδήγηση, συνέπεια και φοβερή μεταδοτικότητα...
+</p>
+<div class="review-footer">
+<div>
+<h4>Maria Tasioula</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Έκανα functional training με τον Κλαιντ και έμεινα πολύ ευχαριστημένη. Είναι εξαιρετικός στη δουλειά του, πολύ προσεκτικός και υποστηρικτικός. Σε πιέζει όσο ακριβώς χρειάζεται, χωρίς υπερβολές, ώστε να βγάλεις τον καλύτερό σου εαυτό, ενώ παράλληλα σε καθοδηγεί σωστά και σε βοηθάει σε κάθε άσκηση. Πολύ επαγγελματίας, με θετική ενέργεια και πραγματικό ενδιαφέρον για τον ασκούμενο.',
+'Eva Karatza',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Εξαιρετικός επαγγελματίας με θετική ενέργεια και πραγματικό ενδιαφέρον...
+</p>
+<div class="review-footer">
+<div>
+<h4>Eva Karatza</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Αρίστος personal trainer με θετική ενέργεια και πάθος για αυτό που κάνει. Τον προτείνω χωρίς δεύτερη σκέψη.',
+'Dimitra Migli',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Άριστος personal trainer με πάθος για αυτό που κάνει...
+</p>
+<div class="review-footer">
+<div>
+<h4>Dimitra Migli</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Εξαιρετικός γυμναστής και πολύ καταρτισμένος!',
+'Kwnstantina Karaxristou',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Εξαιρετικός γυμναστής και πολύ καταρτισμένος.
+</p>
+<div class="review-footer">
+<div>
+<h4>Kwnstantina Karaxristou</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Ο καλύτερος γυμναστής! Για βάρη, boxing και καλλισθενική. Με σφαιρική γνώση, κατανόηση των αναγκών σου και πραγματική αποτελεσματικότητα.',
+'Κατερίνα Τσούτσα',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Ο καλύτερος γυμναστής για βάρη, boxing και καλλισθενική...
+</p>
+<div class="review-footer">
+<div>
+<h4>Κατερίνα Τσούτσα</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Ο καλύτερος γυμναστής και το καλύτερο παιδί!',
+'Theodosia Papaioannou',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Ο καλύτερος γυμναστής και το καλύτερο παιδί!
+</p>
+<div class="review-footer">
+<div>
+<h4>Theodosia Papaioannou</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Εξαίρετος και υποστηρικτικός coach! 10/10.',
+'Stelios Kreouzis',
+'Facebook Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Εξαίρετος και υποστηρικτικός coach.
+</p>
+<div class="review-footer">
+<div>
+<h4>Stelios Kreouzis</h4>
+<span>Facebook Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Ο Clyde ξεχωρίζει για τον επαγγελματισμό και την προσοχή του στη λεπτομέρεια. Προσαρμόζει κάθε προπόνηση στις ανάγκες μου και με βοηθάει να εξελίσσομαι με σταθερά και ασφαλή βήματα. Τον εκτιμώ ιδιαίτερα.',
+'Γεωργία Δρακούλη',
+'Instateacher Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Επαγγελματισμός, προσοχή στη λεπτομέρεια και εξατομίκευση...
+</p>
+<div class="review-footer">
+<div>
+<h4>Γεωργία Δρακούλη</h4>
+<span>Instateacher Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Best coach.',
+'Vivian Stamataki',
+'Instateacher Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Best coach.
+</p>
+<div class="review-footer">
+<div>
+<h4>Vivian Stamataki</h4>
+<span>Instateacher Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Τι να πρωτοπώ για αυτόν τον υπέροχο άνθρωπο - γυμναστή!! Αξιόλογο παιδί με τρομερή γνώση , αγάπη και μεράκι για την δουλειά του!! Είναι πάντα δίπλα σου, ξεκλειδώνοντας τον εαυτό σου να πετύχεις τους στόχους σου!! Έχοντας έναν τέτοιο γυμναστή εννοείται πως με την εμπειρία του και την επιμονή του πετυχαίνεις τους στόχους σου και ένα ακόμα θετικό που έχει .. δεν βαριέσαι ποτέ τα υπέροχα και διαφορετικά μαθήματα του!!!',
+'Αγγελική Τασσοπούλου',
+'Instateacher Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Υπέροχος άνθρωπος με γνώσεις, αγάπη και μεράκι...
+</p>
+<div class="review-footer">
+<div>
+<h4>Αγγελική Τασσοπούλου</h4>
+<span>Instateacher Review</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Εξαιρετικός προπονητής! Με καθοδηγεί σωστά σε κάθε άσκηση, εξηγεί τα πάντα με απλό και κατανοητό τρόπο και με βοηθά να βελτιώνομαι με ασφάλεια. Η υπομονή και η επαγγελματικότητά του κάνουν την προπόνηση ευχάριστη και αποτελεσματική. Τον προτείνω ανεπιφύλακτα!',
+'Marilou',
+'Instateacher Review'
+)">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Εξαιρετικός προπονητής με υπομονή και επαγγελματισμό...
+</p>
+<div class="review-footer">
+<div>
+<h4>Marilou</h4>
+<span>Instateacher Review</span>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+
+
+
+<div class="swiper-pagination"></div>
+
+</div>
+
+</section>
+
+
+
+<div class="reviews-cta">
+
+<a
+href="https://www.facebook.com/profile.php?id=61572138100847"
+target="_blank"
+rel="noopener noreferrer"
+class="reviews-btn">
+
+Δες όλες τις αξιολογήσεις στο Facebook →
+
+</a>
+
+</div>
+
+
+
+
+<!-- LATEST ARTICLES -->
+
+<section>
+
+<h2 class="section-title">Τελευταία Άρθρα</h2>
+
+<div class="blog-grid">
+
+<article class="blog-card">
+
+<img src="images/blog1.jpg" alt="">
+
+<div class="blog-content">
+
+<h3>5 λόγοι να ξεκινήσεις Personal Training</h3>
+
+<p>
+Το personal training δεν είναι μόνο για αθλητές. Δες πώς μπορεί να σε βοηθήσει να πετύχεις τους στόχους σου πιο γρήγορα και με ασφάλεια.
+</p>
+
+<a href="article1.html" class="blog-btn">
+Διάβασε περισσότερα
+</a>
+
+</div>
+
+</article>
+
+<article class="blog-card">
+
+<img src="images/blog2.jpg" alt="">
+
+<div class="blog-content">
+
+<h3>Γιατί η πυγμαχία είναι η απόλυτη άσκηση</h3>
+
+<p>
+Η πυγμαχία συνδυάζει δύναμη, αντοχή, ταχύτητα και αυτοπεποίθηση σε μία ολοκληρωμένη μορφή προπόνησης.
+</p>
+
+<a href="article2.html" class="blog-btn">
+Διάβασε περισσότερα
+</a>
+
+</div>
+
+</article>
+
+<article class="blog-card">
+
+<img src="images/blog3.jpg" alt="">
+
+<div class="blog-content">
+
+<h3>Τα πιο συχνά λάθη στην απώλεια λίπους</h3>
+
+<p>
+Οι περισσότεροι αποτυγχάνουν όχι επειδή δεν προσπαθούν, αλλά επειδή ακολουθούν λάθος στρατηγική.
+</p>
+
+<a href="article3.html" class="blog-btn">
+Διάβασε περισσότερα
+</a>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+
+
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+
+<img id="lightbox-img" onclick="event.stopPropagation()">
+
+</div>
+
+<div id="reviewModal" class="review-modal" onclick="closeReview()">
+
+    <div class="review-modal-content" onclick="event.stopPropagation()">
+
+        <span class="review-close" onclick="closeReview()">&times;</span>
+
+        <div id="modalStars" class="stars"></div>
+
+        <p id="modalText"></p>
+
+        <div class="review-footer">
+
+            <div>
+
+                <h4 id="modalName"></h4>
+
+                <span id="modalSource"></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+© 2026 Jab Fitness
+</footer>
+
+<script>
+function toggleMenu(){
+document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+const swiper = new Swiper(".reviewsSwiper",{
+
+loop:true,
+
+autoplay:{
+delay:3000,
+disableOnInteraction:false,
+},
+
+spaceBetween:30,
+
+pagination:{
+el:".swiper-pagination",
+clickable:true,
+},
+
+breakpoints:{
+
+0:{
+slidesPerView:1,
+},
+
+768:{
+slidesPerView:2,
+},
+
+1100:{
+slidesPerView:3,
+}
+
+}
+
+});
+
+function openLightbox(src){
+
+    document.getElementById("lightbox-img").src = src;
+
+    document.getElementById("lightbox").style.display = "flex";
+
+}
+
+function closeLightbox(){
+
+    document.getElementById("lightbox").style.display = "none";
+
+}
+
+function openReview(stars,text,name,source){
+
+document.getElementById("modalStars").innerHTML = stars;
+
+document.getElementById("modalText").innerHTML = text;
+
+document.getElementById("modalName").innerHTML = name;
+
+document.getElementById("modalSource").innerHTML = source;
+
+document.getElementById("reviewModal").style.display = "flex";
+
+}
+
+function closeReview(){
+
+document.getElementById("reviewModal").style.display = "none";
+
+}
+
+function expandReview(card){
+
+document.querySelectorAll(".review-box").forEach(item=>{
+
+if(item!==card){
+item.classList.remove("active");
+item.classList.add("dim");
+}else{
+item.classList.toggle("active");
+}
+
+});
+
+if(!card.classList.contains("active")){
+
+document.querySelectorAll(".review-box").forEach(item=>{
+item.classList.remove("dim");
+});
+
+}
+
+}
+
+</script>
+
+
+
+
+
+</body>
+</html>
