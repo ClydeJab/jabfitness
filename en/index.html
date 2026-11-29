@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JAB Fitness — Personal Training, Group Training, Boxing and Fitness. Fitness Without the Noise.">
+  <title>JAB Fitness | Fitness Without the Noise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="JAB Fitness - Home">
+        <img src="../images/logo.png" alt="JAB Fitness">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      <li class="language-switch"><a href="../index.html" lang="el">GR</a><span aria-hidden="true"> / </span><a href="index.html" lang="en" aria-current="page">EN</a></li></ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">JAB FITNESS</p>
+        <h1>FITNESS WITHOUT<br>THE NOISE.</h1>
+        <p class="hero-subtitle">PERSONAL TRAINING <span>•</span> SMALL GROUP <span>•</span> BOXING</p>
+      </div>
+      <a href="#training" class="scroll-cue" aria-label="Scroll to training"><span></span></a>
+    </section>
+
+    <section class="section training-section" id="training">
+      <div class="section-heading">
+        <h2>BOXING &amp; FITNESS</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <img src="../images/personal.jpg" alt="Personal Training: Boxing and Fitness">
+          <div class="service-content">
+            
+            <h3>Personal Training</h3>
+            <p>One-to-one training tailored to your goals. Choose boxing, strength training, conditioning, or a combination.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <img src="../images/group.jpg" alt="Group Training: Boxing and Fitness">
+          <div class="service-content">
+            
+            <h3>Group Training</h3>
+            <p>Small-group sessions combining boxing technique, strength work, and conditioning.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="../images/about1.jpg" alt="JAB Fitness coach">
+        </div>
+        <div class="about-text">
+          <h2>A FEW WORDS<br>ABOUT ME.</h2>
+          <p>
+
+Having been involved in sports myself, training has always been an important part of my life. I aim to help people make exercise part of their lives and experience its benefits in their everyday routine.
+
+<br/><br/>
+
+As a coach, I offer personalised training focused on strength, fitness, boxing, or a combination of all three.
+
+<br/><br/>
+
+I believe the most important thing is having the willingness to start. From there, I’m here to work with you through consistent training and proper guidance.
+
+<br/><br/>
+
+<strong>BSc Sports Sciences</strong><br/>
+In Progress
+
+<br/><br/>
+
+<strong>EREPS Personal Trainer</strong><br/>
+EQF Level 4
+
+</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <h2>REVIEWS</h2>
+      </div>
+      <div class="swiper reviewsSwiper">
+
+<div class="swiper-wrapper">
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Excellent guidance, consistency, and a great ability to explain. Every session is carefully tailored to you. Highly recommended!',
+'Maria Tasioula')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Excellent guidance, consistency, and a great ability to explain...
+</p>
+<div class="review-footer">
+<div>
+<h4>Maria Tasioula</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'I did functional training with Clyde and was very happy with the experience. He is excellent at what he does, attentive, and supportive. He pushes you just enough, without overdoing it, while guiding you through every exercise. A true professional who genuinely cares about the people he trains.',
+'Eva Karatza')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+An excellent professional with a positive attitude and genuine care...
+</p>
+<div class="review-footer">
+<div>
+<h4>Eva Karatza</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Αρίστος personal trainer με θετική ενέργεια και πάθος για αυτό που κάνει. Τον προτείνω χωρίς δεύτερη σκέψη.',
+'Dimitra Migli')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+An excellent personal trainer with real passion for his work...
+</p>
+<div class="review-footer">
+<div>
+<h4>Dimitra Migli</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'An excellent and highly knowledgeable trainer!',
+'Kwnstantina Karaxristou')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+An excellent and highly knowledgeable trainer.
+</p>
+<div class="review-footer">
+<div>
+<h4>Kwnstantina Karaxristou</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'The best trainer for weights, boxing, and calisthenics. Broad knowledge, a clear understanding of your needs, and genuinely effective training.',
+'Κατερίνα Τσούτσα')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+The best trainer for weights, boxing, and calisthenics...
+</p>
+<div class="review-footer">
+<div>
+<h4>Κατερίνα Τσούτσα</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'The best trainer and a genuinely great person!',
+'Theodosia Papaioannou')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+The best trainer and a genuinely great person!
+</p>
+<div class="review-footer">
+<div>
+<h4>Theodosia Papaioannou</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'An excellent and supportive coach! 10/10.',
+'Stelios Kreouzis')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+An excellent and supportive coach.
+</p>
+<div class="review-footer">
+<div>
+<h4>Stelios Kreouzis</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Clyde stands out for his professionalism and attention to detail. He adapts every session to my needs and helps me improve steadily and safely. I appreciate his work very much.',
+'Γεωργία Δρακούλη')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Professionalism, attention to detail, and personalised training...
+</p>
+<div class="review-footer">
+<div>
+<h4>Γεωργία Δρακούλη</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'Best coach.',
+'Vivian Stamataki')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+Best coach.
+</p>
+<div class="review-footer">
+<div>
+<h4>Vivian Stamataki</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'What can I say about this wonderful person and trainer! He has great knowledge and real dedication to his work. He is always there to support you and help you reach your goals. With his experience and persistence, you keep progressing—and his varied sessions never get boring!',
+'Αγγελική Τασσοπούλου')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+A wonderful person with knowledge, care, and dedication...
+</p>
+<div class="review-footer">
+<div>
+<h4>Αγγελική Τασσοπούλου</h4>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="swiper-slide">
+<div class="review-box"
+onclick="openReview(
+'★★★★★',
+'An excellent coach! He guides me through every exercise, explains everything clearly, and helps me improve safely. His patience and professionalism make training both enjoyable and effective. Highly recommended!',
+'Marilou')">
+<div class="stars">★★★★★</div>
+<p class="review-text">
+An excellent coach with patience and professionalism...
+</p>
+<div class="review-footer">
+<div>
+<h4>Marilou</h4>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+
+
+
+<div class="swiper-pagination"></div>
+
+</div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="eyebrow">TAKE THE FIRST STEP</p>
+        <h2>LET'S GET<br>TO WORK.</h2>
+        <p class="contact-intro">Have a question or ready to start training? Get in touch.</p>
+        <a class="contact-phone" href="tel:+306943615678">694 361 5678</a>
+        <a class="contact-email" href="mailto:jabfitnbox@gmail.com">jabfitnbox@gmail.com</a>
+        <div class="social-icons">
+          <a href="tel:+306943615678" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://wa.me/306943615678" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="viber://chat?number=%2B306943615678" aria-label="Viber"><i class="fa-brands fa-viber"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="reviewModal" class="review-modal" onclick="closeReview()">
+
+    <div class="review-modal-content" onclick="event.stopPropagation()">
+
+        <span class="review-close" onclick="closeReview()">&times;</span>
+
+        <div id="modalStars" class="stars"></div>
+
+        <p id="modalText"></p>
+
+        <div class="review-footer">
+
+            <div>
+
+                <h4 id="modalName"></h4>
+
+            </div>
+
+        </div>
+
+    </div>\n</div> <footer class="site-footer">
+    <a href="#home" class="footer-brand">JAB FITNESS</a>
+    <p>FITNESS WITHOUT THE NOISE.</p>
+    <span>© 2026 JAB Fitness</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    if (document.querySelector(".reviewsSwiper")) {
+      new Swiper(".reviewsSwiper", {
+        loop: true,
+        autoplay: { delay: 4200, disableOnInteraction: false },
+        spaceBetween: 22,
+        pagination: { el: ".swiper-pagination", clickable: true },
+        breakpoints: {
+          0: { slidesPerView: 1 },
+          700: { slidesPerView: 2 },
+          1050: { slidesPerView: 3 }
+        }
+      });
+    }
+
+    function openReview(stars, text, name) {
+      document.getElementById("modalStars").textContent = stars;
+      document.getElementById("modalText").textContent = text;
+      document.getElementById("modalName").textContent = name;
+      document.getElementById("reviewModal").style.display = "flex";
+      document.body.classList.add("modal-open");
+    }
+
+    function closeReview() {
+      document.getElementById("reviewModal").style.display = "none";
+      document.body.classList.remove("modal-open");
+    }
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeReview();
+    });
+  </script>
+</body>
+</html>
